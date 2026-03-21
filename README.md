@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-math-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-math-tools)
+
 # mcp-math-tools
 
 Math and calculation tools for AI agents, exposed via the [Model Context Protocol (MCP)](https://modelcontextprotocol.io).
